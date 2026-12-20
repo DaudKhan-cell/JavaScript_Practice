@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Counter App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .container {
+            display: inline-block;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+
+        button {
+            margin: 5px;
+            padding: 10px 20px;
+            font-size: 16px;
+        }        
+    </style>
+
+</head>
+<body>
+
+    <div class="container">
+        <h1>Counter App</h1>
+
+        <h2 id="count">0</h2>
+
+        <button id="increase">Increase</button>
+        <button id="decrease">Decrease</button>
+        <button id="reset">Reset</button>
+    </div>
+
+    <script>
+        let count = 0;
+
+let number = document.getElementById("count");
+
+let increase = document.getElementById("increase");
+let decrease = document.getElementById("decrease");
+let reset = document.getElementById("reset");
+
+increase.addEventListener("click", function() {
+
+    count++;
+    number.textContent = count;
+
+});
+
+decrease.addEventListener("click", function() {
+
+    count--;
+    number.textContent = count;
+
+});
+
+reset.addEventListener("click", function() {
+
+    count = 0;
+    number.textContent = count;
+
+});
+    </script>
+</body>
+</html>
